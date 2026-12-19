@@ -199,4 +199,4 @@ C99/C11/C17 with `-pedantic-errors` and enforces at least 95 % line coverage.
 
 ## ⚖️ License
 
-[GPL-2.0](LICENSE)
+[LICENSE](LICENSE)
