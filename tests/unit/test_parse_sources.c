@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-only
+// SPDX-License-Identifier: MPL-2.0
 /*
  * test_parse_sources.c - precedence CLI > sources > env > default,
  * .required and cfg.rule_sources (SDD 7.2 rule 15, 10.2)

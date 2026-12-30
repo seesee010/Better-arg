@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-only
+// SPDX-License-Identifier: MPL-2.0
 /*
  * test_parse_syntax.c - command line syntax: SDD 7.2 rules and the
  * 7.3 edge-case table (abbreviation and response files excluded)

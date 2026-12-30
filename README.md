@@ -9,7 +9,7 @@
 ![CMake](https://img.shields.io/badge/CMake-3.16%2B-064F8C?style=flat&logo=cmake&logoColor=white)
 ![Platforms](https://img.shields.io/badge/platform-Linux%20%7C%20macOS-lightgrey?style=flat)
 ![Coverage](https://img.shields.io/badge/coverage-%E2%89%A595%25%20gated-brightgreen?style=flat)
-[![License: GPL-2.0](https://img.shields.io/badge/license-GPL--2.0-blue?style=flat)](LICENSE)
+[![License: MPL-2.0](https://img.shields.io/badge/license-MPL--2.0-blue?style=flat)](LICENSE)
 [![Style: Linux kernel](https://img.shields.io/badge/style-Linux%20kernel-yellow?style=flat&logo=linux&logoColor=white)](docs/coding-style.rst)
 ![Made With:Agentic_Engineering](https://img.shields.io/badge/made%20with-Agentic_Engineering-red?style=flat)
 
@@ -199,4 +199,8 @@ C99/C11/C17 with `-pedantic-errors` and enforces at least 95 % line coverage.
 
 ## ⚖️ License
 
-[LICENSE](LICENSE)
+Better-arg is licensed under the [Mozilla Public License 2.0](LICENSE).
+
+Two files come from the Linux kernel, are not part of the library and stay under
+[GPL-2.0](LICENSES/GPL-2.0-only.txt): [`docs/coding-style.rst`](docs/coding-style.rst) and
+[`.clang-format`](.clang-format).

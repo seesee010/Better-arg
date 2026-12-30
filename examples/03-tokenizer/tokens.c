@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-only
+// SPDX-License-Identifier: MPL-2.0
 /*
  * tokens.c - Level 2: the pull tokenizer (SDD 6.8)
  *

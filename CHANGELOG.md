@@ -12,6 +12,12 @@ uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html). During
 
 - `CHANGELOG.md` (#38)
 
+### Changed
+
+- License changed from GPL-2.0-only to MPL-2.0. `docs/coding-style.rst` and
+  `.clang-format` come from the Linux kernel and stay GPL-2.0; their license
+  text is in `LICENSES/GPL-2.0-only.txt` (#41)
+
 ## [0.1.0] - 2026-10-11
 
 First feature-complete version: every *Must* and *Should* requirement of

@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: GPL-2.0-only */
+/* SPDX-License-Identifier: MPL-2.0 */
 /*
  * arg.h - Better-arg, a C99 command line argument parsing library
  *

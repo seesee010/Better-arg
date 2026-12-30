@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-only
+// SPDX-License-Identifier: MPL-2.0
 /*
  * parse.c - the main pass, value fallbacks, checks, report and run
  *           (SDD 6.5, 6.7, 7.2, 7.4, 9, 10)

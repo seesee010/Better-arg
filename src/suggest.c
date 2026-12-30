@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-only
+// SPDX-License-Identifier: MPL-2.0
 /*
  * suggest.c - "did you mean ...?" engine (SDD 8.5, 15)
  *

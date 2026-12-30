@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-only
+// SPDX-License-Identifier: MPL-2.0
 /*
  * run.c - Level 0: ARG_RUN() and ARG_RUN_EX() (SDD 6.1, 10.3)
  *

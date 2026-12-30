@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-only
+// SPDX-License-Identifier: MPL-2.0
 /*
  * test_parse_memory.c - arena tiers, exhaustion, the alloc hook and
  * arg_free() (SDD 13)

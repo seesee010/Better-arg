@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-only
+// SPDX-License-Identifier: MPL-2.0
 /*
  * types.c - built-in value types and decorator types (SDD 8.2, 8.3)
  *

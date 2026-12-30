@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-only
+// SPDX-License-Identifier: MPL-2.0
 /*
  * search.c - flags that run functions: ARG_ON and ARG_DO (SDD 6.5)
  *

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-only
+// SPDX-License-Identifier: MPL-2.0
 /*
  * test_parse_values.c - typed values, lists, positionals, ranges,
  * .check functions and .to bindings (SDD 6.3, 6.4, 8, 10)

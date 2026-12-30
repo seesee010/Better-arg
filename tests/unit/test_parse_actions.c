@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-only
+// SPDX-License-Identifier: MPL-2.0
 /*
  * test_parse_actions.c - ARG_DO, ARG_ON, arg_run(), arg_report(),
  * arg_fail() and the exit-on-error path (SDD 6.5, 6.7, 10.3)

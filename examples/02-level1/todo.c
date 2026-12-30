@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-only
+// SPDX-License-Identifier: MPL-2.0
 /*
  * todo.c - Level 1: a static spec and explicit control (SDD 6.7, 9.2)
  *

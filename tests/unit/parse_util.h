@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: GPL-2.0-only */
+/* SPDX-License-Identifier: MPL-2.0 */
 /*
  * parse_util.h - fixtures shared by the test_parse_*.c suites
  *
