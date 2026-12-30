@@ -11,7 +11,7 @@ Better-arg follows the **Linux kernel coding style**, version 4.10:
   unchanged from
   [kernel.org](https://www.kernel.org/doc/html/v4.10/process/coding-style.html)
   (source: `Documentation/process/coding-style.rst` at tag `v4.10`,
-  GPL-2.0, the same license as this project).
+  GPL-2.0).
 - Tooling: [`.clang-format`](.clang-format) and
   [`.editorconfig`](.editorconfig) encode the mechanical parts.
 
@@ -26,7 +26,7 @@ The essentials:
 | Naming | `lower_snake_case`. Public symbols use the `arg_` / `ARG_` prefix; private cross-file symbols use `arg__`. |
 | Functions | Short, doing one thing. Use `goto` for central cleanup. |
 | Comments | `/* C89 style */` only, explaining *what* and *why*, not *how*. |
-| License tag | First line `// SPDX-License-Identifier: GPL-2.0-only` in `.c` files, `/* ... */` in headers, as in the kernel. |
+| License tag | First line `// SPDX-License-Identifier: MPL-2.0` in `.c` files, `/* ... */` in headers, as in the kernel. |
 | Macros | Multi-statement macros in `do { } while (0)`; uppercase names. |
 
 ### Deliberate deviations from the kernel style
@@ -91,6 +91,13 @@ Co-Authored-By: Name <mail@example.org>
 
 `subsystem` is the area being changed: `tokenizer`, `types`, `parse`,
 `help`, `build`, `ci`, `docs`, ...
+
+## License
+
+Better-arg is licensed under the [MPL-2.0](LICENSE). Two files from
+the Linux kernel are the exception: `docs/coding-style.rst` (unchanged copy)
+and `.clang-format` (derived from the kernel's own) stay under
+[GPL-2.0](LICENSES/GPL-2.0-only.txt). They are not part of the library.
 
 ## AI-generated contributions
 

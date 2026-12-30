@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-only
+// SPDX-License-Identifier: MPL-2.0
 /*
  * complete.c - shell completion scripts (SDD 11.3)
  *

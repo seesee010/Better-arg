@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-only
+// SPDX-License-Identifier: MPL-2.0
 /*
  * repo.c - the "pkg repo" subtree, kept in its own file (SDD 6.6)
  *

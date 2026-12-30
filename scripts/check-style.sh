@@ -1,5 +1,5 @@
 #!/bin/sh
-# SPDX-License-Identifier: GPL-2.0-only
+# SPDX-License-Identifier: MPL-2.0
 #
 # check-style.sh - mechanical checks from docs/coding-style.rst
 #

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-only
+// SPDX-License-Identifier: MPL-2.0
 /*
  * test_parse_spec.c - the spec compiler (SDD 5.2, 5.3, 12.3),
  * arg_compile() and arg_foreach_item()

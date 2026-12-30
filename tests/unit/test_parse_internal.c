@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-only
+// SPDX-License-Identifier: MPL-2.0
 /*
  * test_parse_internal.c - the private interface used by rules.c,
  * help.c and complete.c (arg_internal.h, parse.c section), and a

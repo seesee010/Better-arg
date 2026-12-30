@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-only
+// SPDX-License-Identifier: MPL-2.0
 /*
  * test_parse_getters.c - lookup keys and getter behaviour (SDD 5.3, 6.4)
  */

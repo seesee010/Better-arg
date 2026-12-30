@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-only
+// SPDX-License-Identifier: MPL-2.0
 /*
  * test_rules.c - command rules: MUTEX, ONE_OF, ANY_OF, REQUIRES,
  * CONFLICTS, RULE_FN, "set" sources and spec checks (SDD 10)

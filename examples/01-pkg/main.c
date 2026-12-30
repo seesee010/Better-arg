@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-only
+// SPDX-License-Identifier: MPL-2.0
 /*
  * main.c - pkg, a tiny package manager front end (SDD 6.1)
  *

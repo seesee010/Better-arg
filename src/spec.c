@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-only
+// SPDX-License-Identifier: MPL-2.0
 /*
  * spec.c - spec compiler, per-command index and tree walks (SDD 5, 9, 14)
  *

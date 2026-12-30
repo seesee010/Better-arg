@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-only
+// SPDX-License-Identifier: MPL-2.0
 /*
  * test_parse_cmds.c - subcommands, globals, dispatch, ARG_USE (SDD 6.6, 9)
  */

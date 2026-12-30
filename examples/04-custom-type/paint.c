@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-only
+// SPDX-License-Identifier: MPL-2.0
 /*
  * paint.c - a custom value type, enums and a command rule (SDD 8.4, 10)
  *
